@@ -20,4 +20,8 @@ Núna var meira að laga síðurnar og klára hvað var eftir að gera við þæ
 ## Fimmtudagur 10/05/2018
 Brynjar kláraði að setja upp skráningarform og Daníel tók saman SCSS-ið og tókum síðuna saman svo það var hægt að skila henni inn.
 
+## Hvað var eftir
+Við áttum eftir að laga breakpointana okkar og það hefði verið flottara að setja fleiri animations á síðurnar.
+Það hefði líka getað verið önnur síða sem segir meira frá hvenær atburðurinn er um sumartímann.
+
 
