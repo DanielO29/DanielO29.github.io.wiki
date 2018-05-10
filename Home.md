@@ -1,4 +1,4 @@
-# Dagbók Lokaverkefnisins
+# Dagbók 
 
 ## Sunnudagur 26/11/2017
 
