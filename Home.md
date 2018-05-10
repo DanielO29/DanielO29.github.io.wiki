@@ -2,23 +2,16 @@
 ## Höfundar
 Daníel Örn, Brynjar Daði.
 
-## Sunnudagur 26/11/2017
+## Þriðjudagur 17/04/2018
 
-Daníel byrjaði að gera HTML fyrir vefsíðuna á meðan Brynjar var að skrifa ritgerðina.
+## Fimmtudagur 19/04/2018
 
-## Mánudagur 27/11/2017
+## Þriðjudagur 24/04/2018
 
-Í tíma á mánudeginum var Brynjar að halda áfram með ritgerðina fyrir vefsíðuna og Daníel byrjaði að gera CSS skjal fyrir síðuna.
+## Mánudagur 7/05/2018
 
-## Miðvikudagur 29/11/2017
+## Þriðjudagur 8/05/2018
 
-Brynjar setti kláraði CSS og kláraði ritgerðina. Á meðan var Daníel að setja inn myndir og myndbönd.
+## Fimmtudagur 10/05/2018
 
-## Laugardagur 2/12/2017
 
-Síðan tókum við hjálpar rammana og snyrtuðum síðuna og kláruðum hana.
-
-## Heimildir
-
-Við skrifuðum ritgerðina með okkar þekkingu á leiknum en til að finna framleiðendur leiksins þá notuðum við Wikipediu.
-https://en.wikipedia.org/wiki/Overwatch_(video_game)
