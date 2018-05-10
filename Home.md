@@ -1,4 +1,6 @@
 # Dagbók 
+## Höfundar
+Daníel Örn, Brynjar Daði.
 
 ## Sunnudagur 26/11/2017
 
