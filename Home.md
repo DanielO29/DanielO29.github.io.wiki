@@ -24,4 +24,16 @@ Brynjar kláraði að setja upp skráningarform og Daníel tók saman SCSS-ið o
 Við áttum eftir að laga breakpointana okkar og það hefði verið flottara að setja fleiri animations á síðurnar.
 Það hefði líka getað verið önnur síða sem segir meira frá hvenær atburðurinn er um sumartímann.
 
+## Heimildir
+Við spunuðum okkar sögu um fyrirtækið til gamans en notuðum heimildir um flytjendur.
+
+https://en.wikipedia.org/wiki/LunchMoney_Lewis
+
+https://en.wikipedia.org/wiki/Pitbull_(rapper)
+
+https://en.wikipedia.org/wiki/DJ_Khaled
+
+https://en.wikipedia.org/wiki/Rick_Ross
+
+https://en.wikipedia.org/wiki/Flo_Rida
 
